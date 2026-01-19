@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 2026 | Takımlar</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Takım Sayfasına Özel Ek Stiller */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 20px 0 60px 0;
+        }
+        .team-card {
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+        .team-card:hover {
+            transform: translateY(-10px);
+            border-color: #e10600;
+            box-shadow: 0 12px 30px rgba(225, 6, 0, 0.3);
+        }
+        .team-header-bar {
+            height: 12px;
+            width: 100%;
+        }
+        .team-body {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .engine-label {
+            font-size: 0.7rem;
+            color: #ff2a2a;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        .pilot-box {
+            margin: 15px 0;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            border-left: 4px solid #e10600;
+        }
+        .pilot-name {
+            display: block;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #fff;
+            margin-bottom: 4px;
+        }
+        
+        /* Önemli: Buton Stili */
+        .detail-btn {
+            margin-top: auto; /* Butonu en alta sabitle */
+            width: 100%;
+            padding: 12px;
+            background: #e10600;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+        .detail-btn:hover {
+            background: #ff1e16;
+            letter-spacing: 1px;
+            box-shadow: 0 0 15px rgba(225, 6, 0, 0.5);
+        }
+        .back-nav {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body style="display: block;">
+
+    <header class="topbar">
+        <h1>F1 <span style="color:white">2026 GRID</span></h1>
+        <button class="logout-btn" onclick="window.location.href='index.html'">Çıkış</button>
+    </header>
+
+    <main class="content">
+        <div class="back-nav">
+            <button onclick="window.location.href='menü.html'" style="width: auto; padding: 10px 25px;">← Dashboard</button>
+        </div>
+
+        <div class="team-grid">
+            
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #1E41FF;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Red Bull Ford</div>
+                    <h3>Red Bull Racing</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Max Verstappen</span>
+                        <span class="pilot-name">Isack Hadjar</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='redbull.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #E10600;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Ferrari</div>
+                    <h3>Scuderia Ferrari HP</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Charles Leclerc</span>
+                        <span class="pilot-name">Lewis Hamilton</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='ferrari.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #27F4D2;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Mercedes</div>
+                    <h3>Mercedes-AMG Petronas</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">George Russell</span>
+                        <span class="pilot-name">Kimi Antonelli</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='mercedes.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #FF8000;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Mercedes</div>
+                    <h3>McLaren F1 Team</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Lando Norris</span>
+                        <span class="pilot-name">Oscar Piastri</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='mclaren.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #ffffff; border-bottom: 4px solid #f50537;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Audi</div>
+                    <h3>Audi Revolut F1</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Nico Hülkenberg</span>
+                        <span class="pilot-name">Gabriel Bortoleto</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='audi.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #006F62;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Honda</div>
+                    <h3>Aston Martin Aramco</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Fernando Alonso</span>
+                        <span class="pilot-name">Lance Stroll</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='astonmartin.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #000000; border-bottom: 3px solid #FFD700;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Ferrari</div>
+                    <h3>Cadillac F1 Team</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Sergio Pérez</span>
+                        <span class="pilot-name">Valtteri Bottas</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='cadillac.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #00A3E0;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Mercedes</div>
+                    <h3>Williams Racing</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Alex Albon</span>
+                        <span class="pilot-name">Carlos Sainz</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='williams.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #0090FF;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Mercedes</div>
+                    <h3>BWT Alpine F1</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Pierre Gasly</span>
+                        <span class="pilot-name">Franco Colapinto</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='alpine.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #6692FF;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Red Bull Ford</div>
+                    <h3>Visa Cash App RB</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Liam Lawson</span>
+                        <span class="pilot-name">Arvid Lindblad</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='vcarb.html'">İncele</button>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-header-bar" style="background: #EF1B24;"></div>
+                <div class="team-body">
+                    <div class="engine-label">Motor: Ferrari</div>
+                    <h3>Haas F1 Team</h3>
+                    <div class="pilot-box">
+                        <span class="pilot-name">Esteban Ocon</span>
+                        <span class="pilot-name">Oliver Bearman</span>
+                    </div>
+                    <button class="detail-btn" onclick="window.location.href='haas.html'">İncele</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer-signature">By Aek</footer>
+
+</body>
+</html>

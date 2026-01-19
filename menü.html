@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Dashboard | Anasayfa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="display: block;">
+    <header class="topbar">
+        <h1>F1 <span style="color:white">DASHBOARD</span></h1>
+        <button class="logout-btn" onclick="logout()">Çıkış Yap</button>
+    </header>
+
+    <main class="content">
+        <section class="card">
+            <h2>🏁 Formula 1 Dünyası</h2>
+            <p>
+                En yüksek hız, en ileri teknoloji. Pilotların sınırlarını zorladığı,
+                stratejinin ve hızın birleştiği zirve noktasına hoş geldiniz.
+            </p>
+        </section>
+
+        <section class="grid">
+            <div class="mini-card">
+                <h3>🏎️ Takımlar</h3>
+                <ul>
+                    <li>🔴 Ferrari</li>
+                    <li>🔵 Red Bull Racing</li>
+                    <li>🔘 Mercedes</li>
+                    <li>🟠 McLaren</li>
+                </ul>
+                <button onclick="goPage('takimlar.html')">İncele</button>
+            </div>
+
+            <div class="mini-card">
+                <h3>👨‍✈️ Pilotlar</h3>
+                <ul>
+                    <li>1. Max Verstappen</li>
+                    <li>44. Lewis Hamilton</li>
+                    <li>16. Charles Leclerc</li>
+                    <li>4. Lando Norris</li>
+                </ul>
+                <button onclick="goPage('pilotlar.html')">İncele</button>
+            </div>
+
+            <div class="mini-card">
+                <h3>🌍 Efsane Pistler</h3>
+                <ul>
+                    <li>🇲🇨 Monaco GP</li>
+                    <li>🇮🇹 Monza</li>
+                    <li>🇧🇪 Spa-Francorchamps</li>
+                    <li>🇬🇧 Silverstone</li>
+                </ul>
+                <button onclick="goPage('pistler.html')">İncele</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function goPage(page) {
+            window.location.href = page;
+        }
+
+        function logout() {
+            // Basit bir animasyon efekti için
+            document.body.style.opacity = "0";
+            setTimeout(() => {
+                window.location.href = "index.html";
+            }, 500);
+        }
+    </script>
+    <footer class="footer-signature">By Aek</footer>
+</body>
+
+</html>

@@ -1,0 +1,185 @@
+/* Genel Ayarlar ve Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+    color: #eee;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+/* Başlıklar için F1 Fontu */
+h1, h2, h3, .topbar, button {
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* --- GİRİŞ SAYFASI ÖZEL --- */
+.container {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+    padding: 40px;
+    background: rgba(20, 20, 20, 0.95);
+    border-radius: 20px;
+    border: 1px solid #333;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+/* --- DASHBOARD / MENÜ TASARIMI --- */
+.topbar {
+    width: 100%;
+    padding: 20px 5%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #e10600; /* F1 Red */
+    backdrop-filter: blur(10px);
+}
+
+.topbar h1 {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    color: #e10600;
+}
+
+.content {
+    padding: 40px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tanıtım Kartı */
+.card {
+    background: linear-gradient(145deg, #111, #222);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    border-left: 5px solid #e10600;
+}
+
+/* Grid Yapısı */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.mini-card {
+    background: #111;
+    border: 1px solid #333;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.mini-card:hover {
+    transform: translateY(-10px);
+    border-color: #e10600;
+    box-shadow: 0 10px 30px rgba(225, 6, 0, 0.2);
+}
+
+.mini-card h3 {
+    margin-bottom: 15px;
+    color: #e10600;
+}
+
+.mini-card ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.mini-card li {
+    padding: 8px 0;
+    border-bottom: 1px solid #222;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+/* Butonlar */
+button {
+    background: #e10600;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background: #ff1e16;
+    letter-spacing: 1px;
+}
+
+.logout-btn {
+    background: transparent;
+    border: 1px solid #e10600;
+    font-size: 0.8rem;
+    padding: 8px 15px;
+}
+
+/* Form Elemanları */
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #000;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 8px;
+}
+
+input:focus {
+    border-color: #e10600;
+    outline: none;
+}
+/* FOOTER İMZA STİLİ */
+.footer-signature {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #888;
+    text-transform: uppercase;
+    position: relative;
+    width: 100%;
+    margin-top: auto; /* Sayfanın en altına itmek için */
+    cursor: default;
+}
+
+/* Altındaki hareketli çizgi efekti */
+.footer-signature::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 2px;
+    margin: 8px auto 0;
+    background: linear-gradient(90deg, transparent, #ff0000, transparent);
+    background-size: 200% 100%;
+    animation: underlineRace 3s linear infinite;
+}
+
+@keyframes underlineRace {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Hover durumunda hızlanma efekti */
+.footer-signature:hover::after {
+    animation-duration: 1s;
+}
